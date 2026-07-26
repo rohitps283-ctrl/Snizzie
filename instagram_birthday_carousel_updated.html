@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Birthday Carousel 🎀</title>
+<style>
+:root{--pink:#ff5fa2;--pink2:#ff9fc8;--pale:#fff1f7;--text:#553147;--muted:#8a6a7b}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:var(--text);background:linear-gradient(135deg,#fff,#ffe6f1,#fff9fc);min-height:100vh}
+.app{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:16px}
+.post{width:min(100%,480px);background:white;border-radius:28px;overflow:hidden;box-shadow:0 22px 60px rgba(220,69,135,.18)}
+.header{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:1px solid #f7dce8}
+.profile{display:flex;gap:10px;align-items:center}.avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--pink),var(--pink2));color:white;font-weight:bold}
+.handle{font-weight:800}.sub{font-size:.78rem;color:var(--muted)}
+.confetti-btn{border:0;border-radius:999px;padding:10px 13px;background:#fff0f7;color:#ec3f8c;font-weight:800}
+.slide{display:none;min-height:520px;padding:28px 22px;text-align:center;background:linear-gradient(rgba(255,255,255,.84),rgba(255,255,255,.84)),linear-gradient(135deg,#fff8fb,#ffddea);position:relative}
+.slide.active{display:flex;flex-direction:column;justify-content:center}
+.bow{position:absolute;font-size:38px}.tl{top:16px;left:16px}.br{bottom:16px;right:16px}
+img{width:230px;height:230px;object-fit:cover;border-radius:26px;border:8px solid white;box-shadow:0 15px 35px rgba(222,79,142,.22);margin:0 auto 22px}
+h1{font-size:clamp(2.4rem,9vw,4.5rem);line-height:1;margin:0 0 15px}h2{font-size:clamp(2rem,8vw,3.3rem);margin:0 0 16px}h3{font-size:clamp(1.7rem,7vw,2.4rem);margin:0 0 14px}
+.gradient{background:linear-gradient(135deg,#ec3f8c,var(--pink2));-webkit-background-clip:text;color:transparent}
+.muted{color:var(--muted);line-height:1.7}
+.letter{background:#fff;border:2px solid #ffd5e6;border-radius:24px;padding:22px;text-align:left;box-shadow:0 12px 30px rgba(216,74,135,.12)}
+.number{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;margin:0 auto 20px;color:white;font-size:1.8rem;font-weight:900;background:linear-gradient(135deg,var(--pink),var(--pink2))}
+.actions{padding:14px 16px 18px;border-top:1px solid #f7dce8}.icons{font-size:1.3rem;margin-bottom:10px}.dots{display:flex;justify-content:center;gap:7px;margin-bottom:14px}.dot{width:8px;height:8px;border-radius:50%;background:#f2c8da}.dot.active{background:var(--pink)}
+.nav{display:flex;gap:10px}.nav button{flex:1;min-height:46px;border:0;border-radius:999px;font-weight:800}.prev{background:#fff0f7;color:#ec3f8c}.next{background:linear-gradient(135deg,var(--pink),var(--pink2));color:white}
+.confetti{position:fixed;top:-20px;width:10px;height:16px;z-index:9999;animation:fall linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(760deg)}}
+</style>
+</head>
+<body>
+<div class="app"><div class="post">
+<div class="header">
+<div class="profile"><div class="avatar">HB</div><div><div class="handle">birthday.post</div><div class="sub">Made especially for you</div></div></div>
+<button class="confetti-btn" onclick="burst(45)">🎉 Confetti</button>
+</div>
+
+<div class="slide active"><span class="bow tl">🎀</span><span class="bow br">🎀</span>
+<img src="snizzie.jpeg" alt="Birthday girl">
+<h1>Happy Birthday,<br><span class="gradient">CHIHU</span> 💗</h1>
+<p class="muted">A little birthday post I made for you hope you :)</p></div>
+
+<div class="slide"><span class="bow tl">🎀</span><span class="bow br">🤍</span>
+<h2 class="gradient">A little note 💌</h2>
+<div class="letter"><p class="muted">Happy birthday Chihu! Its crazy how someone miles away became such a big part of my life.</p><p class="muted">Thank you for letting me be part of your life,  the random updates, funny conversations, inside jokes, and little moments that brighten up my days.</p><p class="muted">I hope today is as sweet and wonderful as you are. Love you so muchhhhh 💗💗💗 </p></div></div>
+
+<div class="slide"><span class="bow tl">🎀</span><span class="bow br">💗</span>
+<h2 class="gradient">Top 5 Things I Like About You</h2>
+<p class="muted">This list was  difficult to keep to only five...😭</p>
+<div class="letter">
+<p class="muted">Some of these are things you may not even notice about yourself.</p>
+<p class="muted">Some are little things I noticed about you over time.</p>
+<p class="muted">Either way, these are five reasons I’m really glad we became really close friends  over the year 💗 </p>
+</div>
+<p style="margin-top:20px"><strong>Ready? ✨</strong></p>
+</div>
+
+<div class="slide"><span class="bow tl">🎀</span><span class="bow br">✨</span><div class="number">1</div><h3>Your personality</h3><p class="muted">I love how sweet and caring you are. You have an ability to brighten my day without even trying. We could  be talking about the most random things, and somehow I still end up smiling. There's just something about your energy that makes everything feel lighter and I honestly think that's one of the best things about you</p></div>
+<div class="slide"><span class="bow tl">💗</span><span class="bow br">🎀</span><div class="number">2</div><h3>Your Consistency 🤍</h3><p class="muted">Even with all the distance between us, you've always made time for me. Whether you're tired, stressed, or just not in the best mood, you still check in and talk to me. You don't have to, but you still do, and that's something I will never take for granted. It genuinely makes me feel cared for and really special.</p></div>
+<div class="slide"><span class="bow tl">✨</span><span class="bow br">🎀</span><div class="number">3</div><h3>Your Love for Cats 🐈🤍</h3><p class="muted">Also one of my favourite things about you is how much you love cats. I think it's so cute and  adorable to see how excited and happy they make you feel. And I still remember  Caramel the chotu sa cat you met at the sip and-paint. I loved Cutie Caramel too. 🥹.</p></div>
+<div class="slide"><span class="bow tl">🎀</span><span class="bow br">💗</span><div class="number">4</div><h3>Your Confidence & Beauty 🌸</h3><p class="muted">I genuinely think you're one of the prettiest people I've ever seen. I know you always say it's just filters,lighting etc etc but honestly... I don't believe you. 😂 Every photo you post somehow leaves me thinking, "Omg How is she this pretty and cute?" What makes it even better is how confidently you express yourself and share your creativity as an influencer. I love seeing you do what you're passionate about.</p></div>
+<div class="slide"><span class="bow tl">🤍</span><span class="bow br">🎀</span><div class="number">5</div><h3>The fact that you  genuinely just exist 💗💗💗 </h3><p class="muted"></p></div>
+
+<div class="slide"><span class="bow tl">🎀</span><span class="bow br">🎀</span><h1 class="gradient">Happy Birthday! 🎂</h1><p class="muted">I hope this year brings you more reasons to smile and lots of moments worth remembering.</p><p><strong> You are a 10/10 cutie patootie :)) 💗</strong></p><button class="next" style="padding:14px 24px;border:0;border-radius:999px" onclick="burst(140)">Celebrate 🎉</button></div>
+
+<div class="actions"><div class="icons">♡　💬　➤　　　　　　　　　🔖</div><div class="dots" id="dots"></div><div class="nav"><button class="prev" id="prev" onclick="move(-1)">Previous</button><button class="next" id="next" onclick="move(1)">Next</button></div></div>
+</div></div>
+
+<script>
+var slides=document.querySelectorAll('.slide'),current=0,dots=document.getElementById('dots');
+for(var i=0;i<slides.length;i++){var d=document.createElement('div');d.className='dot';dots.appendChild(d)}
+function update(){var ds=document.querySelectorAll('.dot');for(var i=0;i<slides.length;i++){slides[i].classList.remove('active');ds[i].classList.remove('active')}slides[current].classList.add('active');ds[current].classList.add('active');document.getElementById('prev').disabled=current===0;document.getElementById('next').textContent=current===slides.length-1?'Back to Start':'Next'}
+function move(x){if(current===slides.length-1&&x===1)current=0;else current+=x;if(current<0)current=0;if(current>=slides.length)current=slides.length-1;update();burst(12)}
+function burst(n){var colors=['#ff5fa2','#ff9fc8','#ffd7e8','#ffffff','#f8b9d5'];for(var i=0;i<n;i++){var p=document.createElement('div');p.className='confetti';p.style.left=Math.random()*100+'vw';p.style.backgroundColor=colors[Math.floor(Math.random()*colors.length)];p.style.animationDuration=(2.2+Math.random()*2.4)+'s';document.body.appendChild(p);setTimeout((function(e){return function(){if(e.parentNode)e.parentNode.removeChild(e)}})(p),5200)}}
+update();
+</script>
+</body></html>
